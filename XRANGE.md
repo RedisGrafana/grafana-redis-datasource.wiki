@@ -1,1 +1,0 @@
-The command returns the stream entries matching a given range of IDs.
